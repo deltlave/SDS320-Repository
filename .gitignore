@@ -1,0 +1,14 @@
+# Everything in data/ except our own small GeoPackages and the data README
+data/*
+!data/bike_train_v6.gpkg
+!data/labels.gpkg
+!data/patches_restored.gpkg
+!data/aoi_2056.gpkg
+!data/shift_points.gpkg
+!data/vexcel_points.gpkg
+
+# System and Jupyter files
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+*.aux.xml
